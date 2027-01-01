@@ -480,6 +480,7 @@
 
     <div class="actions">
       <button type="button" class="btn primary block" id="printBtn">인쇄 / PDF 저장</button>
+      <p style="margin:6px 0 0;font-size:12px;color:#64748b;text-align:center;">무료판은 인쇄물 하단에 워터마크가 포함됩니다.</p>
       <div class="actions-sub">
         <button type="button" class="btn" id="saveBtn">초안 저장</button>
         <button type="button" class="btn" id="loadBtn">초안 불러오기</button>
@@ -573,7 +574,7 @@
     <div class="upsell-body">
       <span class="upsell-tag">준비 중 · 유료 옵션</span>
       <h2>서식·브랜딩팩이 곧 나와요</h2>
-      <p>워터마크 제거 + 로고·도장을 넣는 인쇄 서식 + 견적 발송·청구·리마인드에 바로 붙여 쓰는 복붙 메시지 문구를 담은 <strong>서식·브랜딩팩</strong>을 준비하고 있어요. 지금 이 무료 도구는 계속 이대로 쓸 수 있습니다.</p>
+      <p>워터마크 제거 + 로고·도장을 넣는 인쇄 서식 + 견적 발송·청구·리마인드에 <strong>복사해 바로 쓰는 메시지 문구 30종</strong>을 담은 <strong>서식·브랜딩팩</strong>을 준비하고 있어요. 지금 이 무료 도구는 계속 이대로 쓸 수 있습니다.</p>
     </div>
     <div class="upsell-links">
       <a href="../freelancer-checklist-free-2027.pdf" target="_blank" rel="noopener">무료 체크리스트 PDF 보기 →</a>
@@ -606,20 +607,20 @@
       title: '견적서',
       issueLabel: '견적일',
       dueLabel: '유효기간',
-      totalLabel: '견적 금액',
-      totalLabelVat: '견적 금액 (부가세 포함)'
+      totalLabel: '최종 견적금액 (공급가액)',
+      totalLabelVat: '최종 견적금액 (부가세 포함)'
     },
     invoice: {
       docNo: 'I-2027-001',
       status: '입금 대기',
-      note: '위 금액을 지급기한 내 아래 입금 계좌로 보내 주시면 감사하겠습니다. 입금 확인 후 영수증 발행을 도와드립니다.',
+      note: '위 금액을 지급기한 내 위 입금 계좌로 보내 주시면 감사하겠습니다. 입금 확인 후 영수증 발행을 도와드립니다.',
       dueDays: 30,
       kicker: 'INVOICE',
       title: '청구서',
       issueLabel: '발행일',
       dueLabel: '지급기한',
-      totalLabel: '청구 금액',
-      totalLabelVat: '청구 금액 (부가세 포함)'
+      totalLabel: '최종 청구금액 (공급가액)',
+      totalLabelVat: '최종 청구금액 (부가세 포함)'
     }
   };
 
@@ -843,7 +844,7 @@
 
     setField($('pBankName'), readValue('bankName'), '은행명');
     setField($('pBankAccount'), readValue('bankAccount'), '계좌번호');
-    setField($('pBankHolder'), readValue('bankHolder'), '예금주');
+    setField($('pBankHolder'), readValue('bankHolder'), '성함');
 
     var rows = state.items.filter(function (it) {
       return String(it.name || '').trim() || String(it.spec || '').trim() || lineAmount(it) > 0;
