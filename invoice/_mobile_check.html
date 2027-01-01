@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>mobile-check</title>
+<style>
+  html,body{margin:0;padding:0;background:#dfe6f1;overflow:hidden}
+  iframe{display:block;border:0;width:390px;height:844px;background:#fff}
+</style>
+</head>
+<body>
+<iframe id="f" src="./"></iframe>
+<script>
+(function(){
+  var f = document.getElementById('f');
+  function apply(){
+    try{
+      var doc = f.contentDocument, win = f.contentWindow;
+      if(!doc) return;
+      var load = doc.getElementById('loadBtn');
+      if(load && !win.__draftLoaded){ win.__draftLoaded = true; load.click(); }
+      var toast = doc.getElementById('toast');
+      if(toast) toast.style.display = 'none';
+      var p = new URLSearchParams(location.search);
+      var y = parseInt(p.get('y') || '0', 10) || 0;
+      win.scrollTo(0, y);
+    }catch(e){}
+  }
+  f.addEventListener('load', function(){
+    setTimeout(apply, 250);
+    setTimeout(apply, 800);
+    setTimeout(apply, 1600);
+  });
+})();
+</script>
+</body>
+</html>
