@@ -50,6 +50,7 @@
   .span2{grid-column:1 / -1}
   .field{min-width:0}
   .field label,.f-label{display:block;font-size:12.5px;font-weight:700;color:#44546f;margin-bottom:5px}
+  .label-hint{font-weight:400;color:#8a97ab;font-size:11.5px}
   input[type=text],input[type=date],input[type=email],input[type=tel],select,textarea{width:100%;font-family:inherit;font-size:14.5px;color:#17233b;background:#fbfcfe;border:1.5px solid #cdd8e8;border-radius:11px;padding:10px 12px;letter-spacing:inherit;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none;appearance:none}
   textarea{resize:vertical;min-height:78px;line-height:1.55}
   select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235a6a84' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:12px;padding-right:32px}
@@ -332,6 +333,10 @@
         <div class="field">
           <label for="dueDate" id="lblDueDate">유효기간</label>
           <input id="dueDate" type="date">
+        </div>
+        <div class="field span2">
+          <label for="note">하단 안내 문구 <span class="label-hint">· 문서 아래에 표시</span></label>
+          <textarea id="note" rows="3" placeholder="문서 하단에 들어갈 안내 문구"></textarea>
         </div>
       </div>
     </section>
