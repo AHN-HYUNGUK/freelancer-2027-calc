@@ -29,9 +29,9 @@
   /* ---------- hero ---------- */
   .hero{max-width:1340px;margin:0 auto;padding:26px 28px 4px}
   .hero-badge{display:inline-flex;align-items:center;gap:6px;background:#eaf2ff;color:#1f4fb8;border:1px solid #cfe0fb;border-radius:999px;font-size:12px;font-weight:700;padding:5px 12px;margin-bottom:12px}
-  .hero h1{margin:0;font-size:31px;line-height:1.28;font-weight:800;letter-spacing:-.035em;color:#13203a}
+  .hero h1{margin:0;font-size:31px;line-height:1.28;font-weight:800;letter-spacing:-.035em;color:#13203a;word-break:keep-all}
   .hero h1 .hl{color:#2b5bd7}
-  .hero p{margin:10px 0 0;font-size:14.5px;color:#5a6a84;max-width:680px}
+  .hero p{margin:10px 0 0;font-size:14.5px;color:#5a6a84;max-width:680px;word-break:keep-all}
 
   /* ---------- layout ---------- */
   .layout{max-width:1340px;margin:22px auto 0;padding:0 28px;display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);gap:30px;align-items:start}
@@ -232,10 +232,12 @@
   }
   @media(max-width:640px){
     body{font-size:14.5px}
-    .topbar{padding:14px 14px 0}
+    .topbar{padding:14px 14px 0;gap:10px}
     .brand-mark{width:36px;height:36px;font-size:11px;border-radius:10px}
+    .brand-text strong{font-size:14.5px;white-space:nowrap}
     .brand-text small{display:none}
     .topnav a{font-size:12px;padding:7px 10px}
+    .topnav a:nth-child(2){display:none}
     .hero{padding:20px 14px 2px}
     .hero h1{font-size:24px}
     .hero p{font-size:13.5px}
@@ -251,7 +253,8 @@
     .btn{padding:11px 10px;font-size:13.5px}
     .paper-frame{padding:10px;border-radius:13px}
     .upsell{padding:18px 16px}
-    .upsell-links{flex-direction:row;flex-wrap:wrap}
+    .upsell-links{flex:1 1 100%;width:100%}
+    .upsell-links a{text-align:center;white-space:normal}
   }
   @media(max-width:380px){
     .actions-sub{grid-template-columns:1fr 1fr 1fr}
