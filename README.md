@@ -6,6 +6,7 @@
 - 배포 페이지: https://ahn-hyunguk.github.io/freelancer-2027-calc/
 - 원본 파일: index.html (단일 HTML, 외부 라이브러리 없음)
 - 무료 체크리스트 PDF: freelancer-checklist-free-2027.pdf (4쪽, 168,004B) — 페이지 하단 무료 다운로드 카드에서 받을 수 있습니다.
+- 2027 자동 견적서·청구서 생성기: https://ahn-hyunguk.github.io/freelancer-2027-calc/invoice/ (invoice/index.html, 2.2%·3.3%·부가세 10% 자동 계산 + A4 인쇄·PDF 저장, 브라우저 안에서만 동작)
 
 ## 안내
 

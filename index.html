@@ -44,6 +44,13 @@
   .freebie .f-desc{font-size:14px;color:#44566e;margin-top:7px}
   .freebie .f-btn{display:block;background:#16305e;color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:16px;border-radius:13px;margin-top:16px;box-shadow:0 3px 10px rgba(22,48,94,.18)}
   .freebie .f-fine{font-size:12px;color:#68778c;margin-top:11px}
+  .tool-link{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid #c7ddff;border-radius:18px;padding:16px 18px;margin-bottom:16px;text-decoration:none;color:#16305e;box-shadow:0 4px 18px rgba(20,50,100,.05)}
+  .tool-link:hover{border-color:#9bbef7;background:#fbfdff}
+  .tool-link .tl-badge{flex:none;background:#16305e;color:#fff;font-size:11px;font-weight:800;border-radius:999px;padding:4px 9px;letter-spacing:.3px}
+  .tool-link .tl-body{flex:1;min-width:0}
+  .tool-link strong{display:block;font-size:16px;letter-spacing:-.3px}
+  .tool-link small{display:block;font-size:13px;color:#44566e;margin-top:2px}
+  .tool-link .tl-arrow{flex:none;font-size:19px;font-weight:800;color:#1457d9}
 </style>
 </head>
 <body>
@@ -53,6 +60,15 @@
     <h1>프리랜서 원천징수<br>3.3% → 2.2%, 내 통장은?</h1>
     <p>매달 덜 떼이는 금액과, 그만큼 2028년 5월에 더 낼 수 있는 금액을 한 화면에서 계산합니다.</p>
   </header>
+
+  <a class="tool-link" href="./invoice/" id="invoiceLink">
+    <span class="tl-badge">무료 도구</span>
+    <span class="tl-body">
+      <strong>2027 자동 견적서·청구서 생성기</strong>
+      <small>2.2% 원천징수·부가세 자동 계산 → A4 인쇄·PDF 저장</small>
+    </span>
+    <span class="tl-arrow" aria-hidden="true">→</span>
+  </a>
 
   <section class="card" aria-label="입력">
     <label for="monthly">월 예상 수입 (원천징수 전, 원)</label>
