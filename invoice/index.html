@@ -36,7 +36,8 @@
   /* ---------- layout ---------- */
   .layout{max-width:1340px;margin:22px auto 0;padding:0 28px;display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);gap:30px;align-items:start}
   .editor{min-width:0}
-  .preview-col{min-width:0;position:sticky;top:16px}
+  .preview-col{min-width:0}
+  @media(min-width:1181px) and (min-height:1030px){.preview-col{position:sticky;top:16px}}
 
   /* ---------- cards & fields ---------- */
   .card{background:#fff;border:1px solid #e2e8f2;border-radius:18px;padding:20px 20px 22px;margin-bottom:16px;box-shadow:0 8px 26px rgba(24,44,84,.055)}
@@ -228,7 +229,6 @@
   /* ---------- responsive ---------- */
   @media(max-width:1180px){
     .layout{grid-template-columns:minmax(0,1fr);max-width:780px}
-    .preview-col{position:static}
   }
   @media(max-width:640px){
     body{font-size:14.5px}
